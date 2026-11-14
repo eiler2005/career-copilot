@@ -12,6 +12,7 @@ an honest next action. Missing required models remain blocked. Independent conte
 must be separate from every contributing author/editor, including a standalone letter author.
 
 - Exactly two master tracks: product and technical-leadership. Domains are overlays.
+- Follow [broad discovery across industries](docs/WORKFLOW.md#broad-discovery-across-industries); past domain experience is evidence to highlight, not a default search restriction or priority.
 - Never put real candidate data, target lists, assessments, documents, source snapshots,
   private paths or credentials in this public repository, including tests and Git history.
 - Use synthetic fixtures. An explicit external workspace is mandatory for real data.

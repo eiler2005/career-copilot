@@ -9,6 +9,8 @@ Read [shared activity and role contracts](../../../docs/AGENT_WORKFLOWS.md#caree
 
 ## Scope and decisions
 
+Apply [broad discovery across industries](../../../docs/WORKFLOW.md#broad-discovery-across-industries) before screening: domain history is supporting evidence, not a default restriction or priority. Inspect plausible unfamiliar-domain roles beyond the default relevant view.
+
 Use discover or compatible offline replay, preserve source bytes and inspect each source status even if exit code is zero. Screen by profile first: `ajh relevance list --relevant` (strong and possible), `ajh relevance explain ID` for the reasons and `ajh relevance search "QUERY"` for keyword requests such as `title:(engineer | инженер) + (ai | ии)`; spend annotation and evaluation on relevant vacancies, report weak and off-profile counts rather than hiding them, and propose `settings.json → relevance` changes when the lists show misses ([profile relevance](../../../docs/RELEVANCE.md)). Relevance is a screen, not a fit judgment. For `review_relevance` tasks or when rules cannot decide, read `ajh relevance pending`, judge each posting against the candidate profile by meaning, and finish the activity (flagship actor) with a `relevance_review` result: verdict, score inside the verdict band, track, summary and fit/gap/risk reasons with fact IDs; never raise a score to hide a gap. Annotate track, role family, management/IC scope, original employer level, eligibility, language and source-linked requirements before evaluate. A skill tag is a suggestion, not proof. Complex fit judgments require the environment flagship.
 
 ## Inputs, outputs and handoff
