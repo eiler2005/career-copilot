@@ -44,7 +44,7 @@ The separate `uv run ajh-dashboard --home ABSOLUTE_WORKSPACE [--host 127.0.0.1] 
 | `restore SNAPSHOT --destination PATH` | Valid backup; new destination | Restored workspace; no active `--home` needed |
 | `privacy check` | `--scope`, `--root`, dictionary, optional Gitleaks/artifact | Public-content/privacy result |
 | `availability check [ID ...]` | `--unverified`, `--stale-days N`, `--limit N`, `--delay S` | Read-only check of stored posting URLs; availability, `availability_check`, history and event |
-| `availability import PATH` | Dashboard `availability-checks.json` | Applies newer web-interface checks to the journal |
+| `availability import PATH` | Dashboard export or private review JSON with a `checks` object keyed by vacancy ID | Applies newer observations to existing cards. Each observation contains `status`, `confidence`, `reason`, `method` and `checked_at` (use ISO 8601 UTC). An `unknown` observation records the attempt and keeps the last confirmed availability and date. |
 | `translations export --output PATH [--all]` | Current journal | Translatable texts missing a Russian or English rendering |
 | `translations import PATH` | Export file with translations and actual translator `actor.model` | `text_translations` records; originals unchanged |
 | `maintenance dedupe [--apply]` | Current journal | Keeps the newest assessment/learning plan per vacancy and track; archives the rest |

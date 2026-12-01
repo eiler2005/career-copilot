@@ -93,6 +93,14 @@ A requirement matrix answers “what does this employer require, and what proves
 
 Track-specific role-family decisions belong in `role_family_gates` keyed by track; the older shared `role_family_gate` remains supported. Mismatched tracks are excluded from the general plan through the unsuitable decision. Unknown tracks remain flagged for clarification and can appear in the general plan; resolve the annotation before treating those requirements as a confirmed track match.
 
+## Reviewing saved vacancies every week or two
+
+Save the IDs of the open vacancies at the start of the review. Check the shortlist first, followed by unresolved and previously unchecked roles. A complete employer job board can cover several cards in one request. Match the employer, posting ID and role. When the same ID now describes a different job, save the new title and URL and flag the original role for review.
+
+Record each attempted check in the private workspace with its time, source URL and evidence. A failed board request or a posting missing from the list leaves the role unconfirmed. Import that observation as `unknown` to preserve the last confirmed status and date. Leave cards outside the request budget on the list for the next review.
+
+Apply the observations with `ajh --home PRIVATE_HOME --activity-id ACTIVITY_ID availability import CHECKS.json` and run `ajh --home PRIVATE_HOME verify`. Check for duplicates by employer, posting ID and canonical URL. Finish the activity with the private report, counts of confirmed and unresolved roles, the unchecked IDs and the next review date. The recurring task can link to the report and retain aggregate counts. [Availability commands](CLI.md)
+
 ## Activity handoff and restart
 
 Every skill starts an activity and finishes it with an explicit result. The request binds inputs, scope, the actual actor and expected result types. The result binds private artifacts, structured records and a next action. Read [agent workflows](AGENT_WORKFLOWS.md) for the schema and role-specific outputs.

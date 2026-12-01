@@ -44,7 +44,7 @@ uv run ajh --home /absolute/private/career-workspace --activity-id ACTIVITY_ID e
 | `restore SNAPSHOT --destination PATH` | Копия и новое назначение | Восстановленное пространство без активного `--home` |
 | `privacy check` | `--scope`, `--root`, словарь, Gitleaks/artifact | Проверка публичного состава и приватности |
 | `availability check [ID ...]` | `--unverified`, `--stale-days N`, `--limit N`, `--delay S` | Проверка сохранённых ссылок на объявления только на чтение; доступность, `availability_check`, история и событие |
-| `availability import PATH` | Файл дашборда `availability-checks.json` | Переносит в журнал более свежие проверки из веб-интерфейса |
+| `availability import PATH` | Экспорт дашборда или JSON личной сверки с объектом `checks`, где ключ — ID вакансии | Записывает свежие наблюдения в существующие карточки. Обязательные поля — `status`, `confidence`, `reason`, `method` и `checked_at` (ISO 8601 в UTC). При `unknown` попытка попадает в историю, а в карточке сохраняются прежний статус и дата его подтверждения. |
 | `translations export --output PATH [--all]` | Текущий журнал | Тексты без русского или английского перевода |
 | `translations import PATH` | Файл экспорта с переводами и фактической моделью переводчика `actor.model` | Записи `text_translations`; оригиналы не меняются |
 | `maintenance dedupe [--apply]` | Текущий журнал | Оставляет самую новую оценку и план подготовки на вакансию и трек; остальные архивирует |
